@@ -107,4 +107,4 @@ async function forward(target: string): Promise<Response> {
 }
 
 // Skip Vite's built assets entirely so normal page loads stay fast.
-export const config = { matcher: ["/((?!assets/).*)"] };
+export const config = { matcher: ["/llms.txt", "/((?!assets/|.*\..*).*)"] };
